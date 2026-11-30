@@ -19,8 +19,3 @@ A Swift Package for reading Minecraft Java Edition save data and presenting an "
 - `AllPlayersMultiGameStatsReportSection`: full SwiftUI report section
 - `GameInstanceReportEntries.build(sources:savesDirectoryName:)`: builds report entries from instance roots
 - `MinecraftPlayerIdentity`: player UUID normalization helpers
-
-## Requirements
-
-- Swift 6
-- macOS 14
